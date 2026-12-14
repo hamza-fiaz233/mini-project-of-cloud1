@@ -11,6 +11,16 @@
 
   <section class="container section">
     <h1>All Events</h1>
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search events by title or venue...">
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="Tech">Tech</option>
+        <option value="Sports">Sports</option>
+        <option value="Cultural">Cultural</option>
+        <option value="Workshop">Workshop</option>
+      </select>
+    </div>
     <p id="message" class="error"></p>
     <div id="eventGrid" class="grid"></div>
   </section>
