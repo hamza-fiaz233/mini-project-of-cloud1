@@ -8,6 +8,8 @@ app.use(express.json());
 
 app.get("/", (req, res) => res.json({ message: "Campus Event API is running" }));
 app.use("/api/events", require("./routes/eventRoutes"));
+app.use("/api", require("./routes/authRoutes"));
+app.use("/api", require("./routes/registrationRoutes"));
 
 app.use((err, req, res, next) => {
   console.error(err);
